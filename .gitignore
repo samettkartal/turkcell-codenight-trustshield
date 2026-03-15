@@ -1,0 +1,49 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.sqlite3
+*.db
+# trustshield.db -> if you want to include the initial DB, we can comment this out, but usually it's ignored.
+# since it's a demo, maybe we don't ignore trustshield.db to make it easy to run. Let's explicitly ignore logs and compiled files.
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+build_log*.txt
+*.pdf
+*.csv
+*.txt
+
+# Ignore specific development/test files
+trustshield.db
+simulate_traffic.py
+migrate_traceability.py
+create_db.py
+reprocess_system.py
+init_auth_db.py
+generate_risky_events.py
+create_and_trigger.py
+
+# IDEs
+.idea/
+.vscode/
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
